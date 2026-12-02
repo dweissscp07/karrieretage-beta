@@ -122,6 +122,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     logo:"padersprinter.jpg",
 
     room:"dreihasen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/padersprinter-gmbh-kraftverkehrsgesellschaft-paderborn-mbh/666",
 
     x:33,
     y:62,
@@ -129,12 +130,13 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     category:"standard",
 
     description:
-    "Öffentlicher Nahverkehr in Paderborn mit vielfältigen technischen und kaufmännischen Berufsbildern.",
+    "Wir, die Kraftverkehrsgesellschaft Paderborn mbH, sind eine 100%ige Tochtergesellschaft der PaderSprinter GmbH und erbringen Dienstleistungen im öffentlichen Personennahverkehr in Paderborn. Über 20 Mio. Menschen fahren Jahr für Jahr pünktlich und sicher mit unserer Busflotte. Service und Qualität stehen bei uns an oberster Stelle. 226 Mitarbeiter sorgen für reibungslose Abläufe vor und hinter den Kulissen bzw. dem Steuer. Als Ausbildungsbetrieb haben wir im Schnitt 7 Auszubildende, die beim PaderSprinter lernen.",
 
     jobs:[
         "Berufskraftfahrer/in",
         "Kaufmann/-frau für Büromanagement",
-        "Kfz-Mechatroniker/in"
+        "Kfz-Mechatroniker/in, Schwerpunkt Nutzfahrzeuge",
+		"Fachkraft - Fahrbetrieb"
     ]
 },
 
