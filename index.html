@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NULLSIEBEN KARRIERETAGE BASIC 1.1</title>
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet">
+
+<style>
+
+:root{
+    --scp-blue:#005ca9;
+    --scp-dark:#1d1d1b;
+    --scp-accent:#C9E8FB;
+    --scp-light:#003866;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+
+
+body{
+    font-family:'Overpass', Arial, sans-serif;
+    background:var(--scp-light);
+    min-height:100vh;
+    overflow-y:auto;
+}
+header{
+    background:var(--scp-dark);
+    color:white;
+    padding:20px;
+}
+
+.header-brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.header-nav{
+    margin-left:auto;
+    display:flex;
+    gap:10px;
+}
+
+.header-nav button{
+    background:var(--scp-blue);
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 16px;
+    cursor:pointer;
+    font-weight:700;
+}
+
+.header-nav button:hover{
+    background:#0070cc;
+}
+
+#mobileFloorSelect{
+    display:none;
+}
+
+.scp-logo{
+
+    height:70px;
+
+    width:auto;
+
+    display:block;
+
+}
+
+.subtitle{
+
+    color:var(--scp-accent);
+
+    font-size:14px;
+
+    margin-top:5px;
+
+    letter-spacing:1px;
+
+}
+
+.layout{
+    display:grid;
+    grid-template-columns:1fr;
+}
+
+
+
+.main{
+    padding:20px;
+}
+
+.zoom-controls{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    z-index:1000;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:12px;
+
+    background:rgba(0,0,0,.45);
+    border-radius:14px;
+}
+
+#zoomDisplay{
+    font-weight:700;
+    min-width:70px;
+    text-align:center;
+    color:white;
+}
+
+.zoom-btn{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:12px;
+    background:var(--scp-blue);
+    color:white;
+    font-size:1.5rem;
+    font-weight:bold;
+    cursor:pointer;
+    flex-shrink:0;
+}
+
+.zoom-btn:hover{
+    opacity:.9;
+}
+
+.floorplan{
+    position:relative;
+    width:100%;
+    height:calc(100vh - 140px);
+    background:white;
+    border-radius:12px;
+    border:1px solid #ccc;
+    overflow:auto;
+}
+
+.plan-wrapper{
+    position:relative;
+    display:inline-block;
+    width:100%;
+transform-origin:top left;
+}
+
+.floorplan-image{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+
+.info{
+    background:white;
+    border-left:1px solid #ddd;
+    padding:25px;
+    overflow:auto;
+
+    position:fixed;
+    top:0;
+    right:-420px;
+
+    width:min(400px, 95vw);
+    height:100vh;
+
+    z-index:5000;
+
+    transition:right .3s ease;
+}
+
+.info.open{
+    right:0;
+box-shadow:
+-15px 0 30px rgba(0,0,0,.25);
+}
+
+#closeInfo{
+    position:absolute;
+    top:15px;
+    right:15px;
+
+    width:36px;
+    height:36px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#005ca9;
+    color:white;
+
+    font-size:20px;
+    cursor:pointer;
+
+    display:none;
+}
+
+.partner-tag{
+
+    display:inline-block;
+
+    background:var(--scp-blue);
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    margin-bottom:15px;
+
+}
+
+.hotspot{
+
+    position:absolute;
+
+    transform:translate(-50%, -50%);
+
+    background:white;
+
+    border:3px solid var(--scp-blue);
+
+    border-radius:8px;
+
+    padding:10px 14px;
+
+    cursor:pointer;
+
+    font-size:13px;
+    font-weight:600;
+
+    text-align:center;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.20);
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+.hotspot.standard{
+    width:auto;
+    height:auto;
+    padding:4px;
+}
+.hotspot.top{
+    width:auto;
+    height:auto;
+    padding:12px;
+}
+
+.hotspot.exclusive{
+    border:4px solid gold;
+    width:220px;
+    min-height:140px;
+}
+
+.company-logo{
+    max-width:95%;
+    max-height:95%;
+    width:auto;
+    height:auto;
+    object-fit:contain;
+}
+
+.hotspot.standard .company-logo{
+    width:clamp(40px, 4vw, 80px);
+}
+
+.hotspot.top .company-logo{
+    width:clamp(60px, 5vw, 110px);
+}
+
+.hotspot.exclusive .company-logo{
+    width:clamp(90px, 6vw, 150px);
+}
+
+.hotspot:hover{
+    background:#eef8ff;
+}
+
+.btn{
+
+    display:block;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:14px;
+
+    border-radius:8px;
+
+    margin-top:15px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+.presentation{
+    background:var(--scp-blue);
+}
+
+.accordion{
+    margin-top:15px;
+}
+
+.accordion-header{
+    width:100%;
+    padding:12px;
+    background:#f5f7fa;
+    border:1px solid #ddd;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:700;
+    text-align:left;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.accordion-content{
+    display:none;
+    padding:12px;
+    border-left:1px solid #ddd;
+    border-right:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+    border-radius:0 0 8px 8px;
+}
+
+.accordion-content.open{
+    display:block;
+}
+
+.website{
+    background:#6c757d;
+}
+
+
+.booking{
+    background:var(--scp-blue);
+}
+
+
+
+
+ul{
+    padding-left:20px;
+    margin-top:10px;
+}
+
+.floor-overview{
+    background:#f5f7fa;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:20px;
+    border-left:5px solid var(--scp-blue);
+}
+
+.floor-overview h3{
+    margin-bottom:12px;
+    color:var(--scp-blue);
+    font-size:1rem;
+}
+
+.floor-item{
+    margin-bottom:10px;
+    padding-bottom:10px;
+    border-bottom:1px solid #ddd;
+    font-size:.9rem;
+    line-height:1.4;
+}
+
+.floor-item:last-child{
+    margin-bottom:0;
+    padding-bottom:0;
+    border-bottom:none;
+}
+
+.floor-item strong{
+    color:var(--scp-blue);
+}
+
+@media(max-width:1200px){
+
+    .floorplan{
+        height:auto;
+        min-height:600px;
+    }
+
+    .info{
+        background:
+        linear-gradient(
+            180deg,
+            white 0%,
+            var(--scp-accent) 100%
+        );
+    }
+}
+
+#positionInfo{
+
+display:none;
+
+    position:fixed;
+
+
+    bottom:20px;
+    left:260px;
+
+    background:#001F4D;
+
+    color:white;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+
+    font-family:monospace;
+
+    z-index:9999;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.25);
+
+}
+
+
+
+/* HIER EINFÜGEN */
+
+@media(max-width:900px){
+
+    .layout{
+        grid-template-columns:1fr;
+        height:auto;
+    }
+
+  .floorplan{
+        height:auto;
+        min-height:500px;
+    }
+
+.header-nav button{
+    display:none;
+}
+
+
+
+    .main{
+        padding:15px;
+    }
+.zoom-controls{
+    display:none;
+}
+#zoomDisplay{
+    display:none;
+}
+
+#mobileFloorSelect{
+    display:block;
+    width:220px;
+    margin:5px auto;
+    padding:12px;
+    border-radius:10px;
+    border:none;
+    font-weight:700;
+    background:#0057a4;
+    color:white;
+}
+
+
+
+   
+
+    .floorplan{
+        min-height:auto;
+    }
+
+    .header-brand{
+        flex-direction:column;
+        gap:6px;
+    }
+
+    h1{
+        font-size:1.8rem;
+        line-height:1.1;
+    }
+
+.scp-logo{
+    height:50px;
+}
+
+    .subtitle{
+        text-align:center;
+    }
+
+
+
+
+
+
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-brand">
+
+        <img
+            src="logos/scp07-logo.png"
+            alt="SC Paderborn 07"
+            class="scp-logo">
+
+        <div>
+
+            <h1>
+                NULLSIEBEN KARRIERETAGE
+            </h1>
+
+            <div class="subtitle">
+
+                Karriere entdecken.
+                Zukunft gestalten.
+
+            </div>
+
+        </div>
+
+<div class="header-nav">
+    <button onclick="showRoom('mixed')">EG</button>
+    <button onclick="showRoom('pfauen')">1. OG</button>
+    <button onclick="showRoom('dreihasen')">2. OG</button>
+    <button onclick="showRoom('nullsieben')">3. OG</button>
+</div>
+
+<select id="mobileFloorSelect">
+    <option value="mixed">EG</option>
+    <option value="pfauen">1. OG</option>
+    <option value="dreihasen">2. OG</option>
+    <option value="nullsieben">3. OG</option>
+</select>
+
+
+
+    </div>
+
+</header>
+
+<div class="layout">
+
+   
+
+    <main class="main">
+
+        
+
+
+      <div id="floorplan" class="floorplan">
+
+<div class="zoom-controls">
+
+    <button id="zoomOut"
+            class="zoom-btn">
+        −
+    </button>
+
+    <span id="zoomDisplay">
+        100%
+    </span>
+
+    <button id="zoomIn"
+            class="zoom-btn">
+        +
+    </button>
+
+</div>
+
+    <div id="planWrapper" class="plan-wrapper">
+        <img id="floorplanImage" class="floorplan-image">
+    </div>
+</div>
+
+    </main>
+
+    <aside class="info" id="infoPanel">
+
+    <button id="closeInfo">✕</button>
+
+    <div id="companyInfo">
+
+            <h2>Willkommen</h2>
+
+            <br>
+
+            <p>
+                Bitte wählen Sie ein Unternehmen
+                auf dem Grundriss aus.
+            </p>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="data/companies.js"></script>
+
+<script>
+
+
+
+function showCompany(company){
+
+document
+.getElementById('infoPanel')
+.classList.add('open');
+
+document
+.getElementById('closeInfo')
+.style.display = 'block';
+
+
+document.getElementById(
+'companyInfo'
+).innerHTML=`
+
+<span class="partner-tag">
+${company.category}
+</span>
+
+<h2>
+${company.name}
+</h2>
+
+<br>
+
+<div class="accordion">
+
+    <button class="accordion-header">
+        Unternehmensprofil
+    </button>
+
+    <div class="accordion-content">
+        <p>${company.description}</p>
+    </div>
+
+</div>
+
+<div class="accordion">
+
+    <button class="accordion-header">
+        Karrieremöglichkeiten
+    </button>
+
+    <div class="accordion-content">
+        <ul>
+            ${company.jobs
+                .map(job=>`<li>${job}</li>`)
+                .join('')}
+        </ul>
+    </div>
+
+</div>
+
+${
+    company.website
+    ?
+    `
+    <a href="${company.website}"
+       target="_blank"
+       class="btn website">
+       Zur Website
+    </a>
+    `
+    :
+    ''
+}
+
+${
+    company.presentationUrl
+    ?
+    `
+    <a href="${company.presentationUrl}"
+       target="_blank"
+       class="btn presentation">
+       Unternehmenspräsentation
+    </a>
+    `
+    :
+    ''
+}
+
+${
+    company.bookingUrl
+    ?
+    `
+    <a href="${company.bookingUrl}"
+       target="_blank"
+       class="btn booking">
+       Termin buchen
+    </a>
+    `
+    :
+    ''
+}
+`;
+
+}
+
+function showRoom(room){
+
+const fp =
+document.getElementById(
+'floorplan'
+);
+
+const planWrapper =
+document.getElementById(
+'planWrapper'
+);
+
+const img =
+document.getElementById(
+'floorplanImage'
+);
+
+document
+.querySelectorAll(
+'.hotspot'
+)
+.forEach(el => el.remove());
+
+planWrapper.querySelectorAll('.hotspot')
+.forEach(el => el.remove());
+
+img.style.display = "block";
+
+switch(room){
+
+
+case "libori":
+
+
+
+img.src = "rooms/pfauen.png";
+
+break;
+
+case "pfauen":
+
+
+
+img.src = "rooms/pfauen.png";
+
+break;
+
+case "mixed":
+
+   
+
+    img.style.display = "block";
+    img.src = "rooms/mixed.png";
+
+    break;
+
+case "dreihasen":
+
+    
+
+    img.style.display = "block";
+    img.src = "rooms/dreihasen.png";
+
+    break;
+
+case "nullsieben":
+
+  
+
+    img.style.display = "block";
+    img.src = "rooms/nullsieben.png";
+
+    break;
+
+}
+
+
+
+companies
+.filter(c=>c.room===room)
+.forEach(company=>{
+
+const div=
+document.createElement('div');
+
+div.className=
+`hotspot ${company.category}`;
+
+div.style.left=
+company.x+'%';
+
+div.style.top=
+company.y+'%';
+
+
+div.innerHTML = `
+<img
+    src="logos/${company.logo}"
+    alt="${company.name}"
+    class="company-logo ${company.category}">
+`;
+
+div.onclick=
+()=>showCompany(company);
+
+planWrapper.appendChild(div);
+
+});
+
+}
+
+let zoomLevel =
+window.innerWidth <= 900
+    ? 1
+    : 1;
+
+showRoom('mixed');
+
+document
+.getElementById('mobileFloorSelect')
+.addEventListener('change', function() {
+    showRoom(this.value);
+});
+
+document
+.getElementById('closeInfo')
+.addEventListener('click', function(){
+
+    document
+    .getElementById('infoPanel')
+    .classList.remove('open');
+
+    document
+    .getElementById('closeInfo')
+    .style.display = 'none';
+
+});
+
+document.getElementById(
+    'planWrapper'
+).style.transform =
+`scale(${zoomLevel})`;
+
+document
+.getElementById('zoomIn')
+.addEventListener('click',()=>{
+
+    zoomLevel += 0.25;
+document.getElementById(
+    'zoomDisplay'
+).innerText =
+Math.round(
+    zoomLevel * 100
+) + "%";
+    document
+    .getElementById('planWrapper')
+    .style.transform =
+    `scale(${zoomLevel})`;
+
+});
+
+
+
+document
+.getElementById('zoomOut')
+.addEventListener('click',()=>{
+
+    if(zoomLevel <= 0.5)
+        return;
+
+    zoomLevel -= 0.25;
+document.getElementById(
+    'zoomDisplay'
+).innerText =
+Math.round(
+    zoomLevel * 100
+) + "%";
+    document
+    .getElementById('planWrapper')
+    .style.transform =
+    `scale(${zoomLevel})`;
+
+});
+
+document.addEventListener(
+'click',
+function(e){
+
+    if(
+        e.target.classList.contains(
+            'accordion-header'
+        )
+    ){
+
+        const content =
+        e.target.nextElementSibling;
+
+        content.classList.toggle(
+            'open'
+        );
+
+    }
+
+});
+
+
+
+document.addEventListener(
+'keydown',
+function(event){
+
+    if(
+        event.ctrlKey &&
+        event.shiftKey &&
+        event.key.toLowerCase() === 'k'
+    ){
+
+        editMode = !editMode;
+
+        document.getElementById(
+            'positionInfo'
+        ).style.display =
+
+        editMode
+            ? 'block'
+            : 'none';
+
+        alert(
+
+            editMode
+
+            ? 'Positionierungsmodus aktiviert'
+            : 'Positionierungsmodus deaktiviert'
+
+        );
+
+    }
+
+});
+
+
+
+const floorplan =
+document.getElementById(
+'floorplan'
+);
+
+floorplan.addEventListener(
+'click',
+function(event){
+
+if(!editMode)
+    return;
+
+    const rect =
+        floorplan.getBoundingClientRect();
+
+    const x =
+        Math.round(
+            ((event.clientX - rect.left)
+            / rect.width) * 100
+        );
+
+    const y =
+        Math.round(
+            ((event.clientY - rect.top)
+            / rect.height) * 100
+        );
+
+   document.getElementById(
+    'positionInfo'
+).innerHTML =
+
+`
+x:${x}<br>
+y:${y}
+
+<hr>
+
+x:${x},
+y:${y},
+`;
+
+    console.log(
+        `x:${x}, y:${y}`
+    );
+
+}
+);
+
+let editMode = false;
+
+</script>
+
+<div id="positionInfo">
+
+x: -
+<br>
+y: -
+
+</div>
+
+</body>
+</html>

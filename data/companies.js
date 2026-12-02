@@ -1,0 +1,321 @@
+const companies = [
+
+{
+    name:"Bremer",
+
+
+    logo:"bremer.jpg",
+
+    room:"dreihasen",
+
+    x:12,
+    y:74,
+
+    category:"top",
+
+    description:
+    "BREMER gehört zu den führenden Unternehmen im schlüsselfertigen Industrie- und Gewerbebau.",
+
+    jobs:[
+        "Bauzeichner/in",
+        "Technische/r Systemplaner/in",
+        "Duales Studium Bauingenieurwesen"
+    ]
+},
+
+{	
+	name:"Hartmann International GmbH & Co. KG",
+	logo:"hartmann.png",
+	room:"dreihasen",
+	x:19,
+	y:44,
+	category:"top",
+	description:
+	"Die HARTMANN INTERNATIONAL GmbH & Co. KG ist ein mittelständisches, weltweit agierendes Full-Service-Logistikunternehmen mit Sitz in Paderborn und Ibbenbüren. Das Unternehmen befindet sich in sechster Generation in Familienhand und feiert in diesem Jahr sein 170-jähriges Firmenjubiläum. Rund 800 Mitarbeiter sind in den Unternehmensbereichen Spedition und Logistik sowie weltweit der Air, Sea & Rail und der Umzugslogistik beschäftigt. Aktuell bilden wir rund 55 Nachwuchslogistiker in insgesamt acht Bereichen aus.Wer einmal einen Einblick in unsere Logistikwelt erhalten möchte, kann dies gerne in einem Praktikum bei uns tun – egal ob im kaufmännischen oder gewerblichen Bereich.",
+	jobs:[
+	"Fachkraft für Lagerlogistik",
+	"Fachlagerist/in",
+	"Fachkraft - Möbel-,Küchen- und Umzugsservice",
+	"Kaufmann/-frau - Spedition und Logistikdienstleistung in Paderborn",
+	"Kaufmann/-frau - Büromanagement",
+	"Fachinformatiker/in - Systemintegration",
+	"Berufskraftfahrer/in"
+	]
+},
+
+{
+    name:"Volksbank",
+
+    logo:"volksbank.jpg",
+
+    room:"pfauen",
+
+    x:26,
+    y:37,
+
+    category:"top",
+
+    description:
+    "Regional verankerte Genossenschaftsbank mit Ausbildungs- und Studienmöglichkeiten im Finanzbereich.",
+
+    jobs:[
+        "Bankkaufmann/-frau",
+        "Duales Studium Banking & Finance"
+    ]
+},
+
+{
+    name:"Erzbistum Paderborn",
+
+    logo:"erzbistum.jpg",
+
+    room:"pfauen",
+
+    x:17,
+    y:37,
+
+    category:"standard",
+	website:"https://unternehmen.connect-pb.de/unternehmen/erzbistum-paderborn/292",
+
+    description:
+    `Das Erzbistum Paderborn – Lebendige Kirche für 1,5 Millionen katholische Christinnen und Christen und Arbeitgeber für annähernd 3.000 Mitarbeiterinnen und Mitarbeiter. Das Erzbistum Paderborn geht mit seinen vielfältigen kirchlichen Institutionen unterschiedlichsten Aufgaben nach. Vielfalt bedeutet für uns: Wir brauchen die Kompetenz und das Miteinander unterschiedlicher Menschen, die in den verschiedensten Berufen und Arbeitsbereichen tätig sind. Entdecke daher jetzt unsere vielfältige Ausbildungsberufe und Studienmöglichkeiten!`,
+
+    jobs:[
+        "Verwaltungsfachangestellte/r",
+        "Fachinformatiker/in",
+        "Fachinformatiker/in",
+	"Koch/Köchin",
+	"Hotelfachmann/-frau",
+	"Studium der angewandten Theologie mit Berufsziel Gemeindereferent/in",
+	"Studium der katholischen Theologie mit Berufsziel Pastoralreferent/in",
+	"Studium der katholischen Theologie mit Berufsziel Priester",
+	"Geomatiker/in",
+	"Kaufmann/-frau für IT-System-Management"
+    ]
+},
+
+{
+    name:"PaderSprinter",
+
+    logo:"padersprinter.jpg",
+
+    room:"dreihasen",
+
+    x:33,
+    y:62,
+
+    category:"standard",
+
+    description:
+    "Öffentlicher Nahverkehr in Paderborn mit vielfältigen technischen und kaufmännischen Berufsbildern.",
+
+    jobs:[
+        "Berufskraftfahrer/in",
+        "Kaufmann/-frau für Büromanagement",
+        "Kfz-Mechatroniker/in"
+    ]
+},
+
+{
+    name:"Bundespolizei",
+
+    logo:"bundespolizei.jpg",
+
+    room:"dreihasen",
+
+    x:19,
+    y:61,
+
+    category:"standard",
+
+    description:
+    "Karriere im mittleren und gehobenen Polizeivollzugsdienst.",
+
+    jobs:[
+        "Polizeivollzugsdienst",
+        "Duales Studium Bundespolizei"
+    ]
+},
+
+{
+    name:"Diebold Nixdorf Systems GmbH",
+
+    logo:"diebold.png",
+
+    room:"nullsieben",
+
+    x:50,
+    y:69,
+
+    category:"top",
+
+    description:
+    "Technologieunternehmen für Banking- und Retail-Lösungen.",
+
+    jobs:[
+        "Fachinformatiker/in",
+        "Elektroniker/in",
+        "Kaufmann/-frau für IT-Systemmanagement"
+    ]
+},
+
+{
+    name:"Kreis Paderborn",
+
+    logo:"kreispb.png",
+
+    room:"dreihasen",
+
+    x:46,
+    y:72,
+
+    category:"top",
+
+bookingUrl:"https://fussballschule.scpaderborn07.de/de/portal/events/368-fast-meeting-kreis-paderborn",
+website:"https://www.kreis-paderborn.de/kreis_paderborn/verwaltung/stellenangebote/Karriere-beim-Kreis.php",
+
+    description:
+    `Nah bei den Menschen – dafür steht die Kreisverwaltung Paderborn.
+Rund 1.530 Mitarbeitende setzen sich täglich dafür ein, den Kreis Paderborn als lebenswerte Region mitzugestalten und den Bedürfnissen der Bürgerinnen und Bürger sowie unserer kreisangehörigen Kommunen gerecht zu werden. Als kommunaler Dienstleister stehen wir für eine bürgernahe, zugängliche und serviceorientierte Verwaltung, die gesellschaftliche Herausforderungen aufgreift und gemeinsam Lösungen entwickelt.
+Unsere Vision ist es, Dinge möglich zu machen, anstatt sie zu verhindern. Grundlage dafür ist ein gemeinsames Werteverständnis, welches unser Handeln und unsere Zusammenarbeit prägt. Wir begegnen gesellschaftlichen Herausforderungen transparent, kraftvoll und beweglich – immer mit dem Ziel, zum Wohl der Menschen und Kommunen in unserem Kreis zu handeln.
+Dabei setzen wir auf regelmäßiges Feedback und die Bereitschaft, uns kontinuierlich weiterzuentwickeln. Die Vielfalt, Erfahrungen und Potenziale unserer langjährigen und neuen Mitarbeitenden verstehen wir als besondere Stärke, die wir bewusst nutzen und fördern.
+Gleichzeitig gehört zu unserer Vision, verantwortungsvoll mit unseren Ressourcen umzugehen, klare Schwerpunkte zu setzen und uns auf die gemeinsam definierten Kernthemen zu konzentrieren.
+So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientierte und leistungsfähige Organisation weiterentwickeln, die Veränderungen aktiv gestaltet und gemeinsam gute Lösungen für die Menschen in unserem Kreis findet.`,
+
+    jobs:[
+        "Bachelor of Arts - Verwaltungsinformatik",
+	"Geomatiker/in",
+	"Fachinformatiker/in - Systemintegration",
+	"Bachelor Soziale Arbeit dual",
+	"Bachelor of Science - Wirtschaftsinformatik dual",
+	"Bachelor of Laws - Rechtswissenschaften",
+	"Bachelor of Arts - Verwaltungsbetriebswirtschaftslehre",
+	"Straßenwärter/in",
+	"Vermessungstechniker/in",
+	"Verwaltungsfachangestellte/r",
+	"Notfallsanitäter/in",
+	"Kaufmann/-frau - Tourismus und Freizeit",
+	"Bachelor Bauingenieurwesen"
+    ]
+},
+{
+    name:"St. Vincenz Kliniken",
+
+    logo:"vincenz.jpg",
+
+    room:"pfauen",
+
+    x:35,
+    y:37,
+
+    category:"standard",
+
+	bookingUrl:"https://fussballschule.scpaderborn07.de/de/portal/events/369-fast-meeting-st-vincenz-kliniken",
+	website:"https://unternehmen.connect-pb.de/unternehmen/st-vincenz-kliniken/309",
+
+    description:
+    `Deine Karriere in der Pflege. Die St. Vincenz-Kliniken GmbH beteiligen sich aktiv an der Ausbildung junger Menschen und sind einer der größten Ausbildungsträger in Ostwestfalen-Lippe. In unserem St.-Vincenz Campus bieten wir bis zu 280 Ausbildungsplätze in verschiedenen Gesundheitsfachberufen an. Starte Deine Ausbildung zum nächstmöglichen Termin bei uns in den Vincenz-Kliniken 💪🏻😇🚑💚🥼💊🩹💉🩺`,
+
+    jobs:[
+        "Anästhesietechnische Assistenz",
+	"Operationstechnsche/r Assistent/in",
+	"Bachelor Pflege dual",
+	"Pflegefachperson",
+	"Pflegefachassistent/in"
+    ]
+},
+
+{
+    name:"Bundeswehr",
+
+    logo:"bundeswehr.png",
+
+    room:"dreihasen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/bundeswehr-karriereberatungsbuero-paderborn/316",
+
+    x:26,
+    y:61,
+
+    category:"standard",
+
+    description:
+    `Die Bundeswehrangehörigen – Frauen und Männer in Uniform und Zivil – leisten täglich ihren Dienst und erfüllen dabei oftmals gefährliche Aufgaben. Das tun sie stets im Auftrag der Politik. Die Aufgabengebiete sind breit gefächert. IT-Spezialist/in, Notfallsanitäter/in, Panzerkommandant/in, Koch/Köchin, Pilot/in, Jurist/in... Und was viele gar nicht wissen: Neben den militärischen Laufbahnen bietet die Bundeswehr zahlreiche Einstiegsmöglichkeiten im zivilen Bereich. Den Schulabschluss gerade in der Tasche? Dann als Azubi in einem von über 50 Ausbildungsberufen oder mit einem Dualen Studium durchstarten! Ausbildung oder Studium schon absolviert? Dann ist das Traineeprogramm für den mittleren, gehobenen oder höheren Dienst das richtige für dich, um als Beamtin bzw. Beamter Karriere zu machen. Mit deiner mehrjährigen Berufserfahrung und deiner Expertise bist du bei uns im Direkteinstieg willkommen. Weitere Informationen zu deinen individuellen Karrieremöglichkeiten findest du auf bundeswehrkarriere.de oder im direkten Gespräch mit unseren Karriereberatenden. `,
+
+    jobs:[
+        "Militärische Laufbahnen Soldat/in auf Zeit in der Laufbahn der Mannschaften",
+	"Militärische Laufbahnen Soldat/in auf Zeit in der Laufbahn der Unteroffiziere",
+	"Militärische Laufbahnen Soldat/in auf Zeit in der Laufbahn der Feldwebel",
+	"Militärische Laufbahnen Soldat/in auf Zeit in der Laufbahn der Offiziere mit Studium",
+	"Beamtenausbildung mittlerer nichttechnischer Dienst",
+	"Beamtenausbildung gehobener nichttechnischer Dienst (Duales Studium)",
+	"Beamtenausbildung gehobener technischer Dienst Fachrichtung Wehrtechnik (Duales Studium)",
+	"Beamtenausbildung gehobener feuerwehrtechnischer Dienst (Duales Studium)",
+	"Verwaltungsfachangestellte/r",
+	"Gärntner/in - Garten- und Landschaftsbau",
+	"Medizinische/r Fachangestellte/r",
+	"Zahnmedizinische/r Fachangestellte/r"
+    ]
+},
+
+{
+    name:"Thormaehlen-Peuckert",
+
+    logo:"thormaehlen.gif",
+
+    room:"dreihasen",
+
+    x:33,
+    y:55,
+
+    category:"standard",
+
+    description:
+    "n.n.b.",
+
+    jobs:[
+        
+    ]
+},
+
+{
+    name:"Altenheim St. Clara",
+
+    logo:"stclara.png",
+
+    room:"pfauen",
+
+    x:16,
+    y:50,
+
+    category:"standard",
+
+    description:
+    "n.n.b.",
+
+    jobs:[
+        
+    ]
+},
+
+{
+    name:"Fachhochschule der Wirtschaft",
+
+    logo:"fhdw.webp",
+
+    room:"pfauen",
+
+    x:22,
+    y:50,
+
+    category:"top",
+
+    description:
+    "Regional verankerte Genossenschaftsbank mit Ausbildungs- und Studienmöglichkeiten im Finanzbereich.",
+
+    jobs:[
+        "Bankkaufmann/-frau",
+        "Duales Studium Banking & Finance"
+    ]
+},
+
+];
