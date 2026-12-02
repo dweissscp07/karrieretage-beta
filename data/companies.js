@@ -69,6 +69,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     logo:"volksbank.jpg",
 
     room:"pfauen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/verbundvolksbank-owl-eg/60",
 
     x:26,
     y:37,
