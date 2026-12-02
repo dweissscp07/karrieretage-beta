@@ -175,12 +175,18 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     category:"top",
 
     description:
-    "Technologieunternehmen für Banking- und Retail-Lösungen.",
+    `Seit mehr als 160 Jahren sind wir Ihr Partner! Alles begann mit dem Bau von Tresoren – Sicherheit ist daher fest in unserer DNA verankert. Heute sind wir ein strategischer und ganzheitlicher End-to-End-Anbieter für Services, Software, Hardware und Sicherheit. Gemeinsam mit unseren weltweiten Kunden treiben wir Connected Commerce für die Zukunft des Banking und Handels voran. Wir automatisieren, digitalisieren und verändern das Banken- und Handelsgeschäft. Weitere Informationen finden Sie auf der <a href="https://www.dieboldnixdorf.com/de-de/about-us/who-we-are" target="_blank" rel="noopener noreferrer">Website von Diebold Nixdorf</a>.',
 
     jobs:[
-        "Fachinformatiker/in",
-        "Elektroniker/in",
-        "Kaufmann/-frau für IT-Systemmanagement"
+        "IT-System-Elektroniker/in",
+		"Industriemechaniker/in",
+		"Verfahrensmechaniker/in",
+		"Duales Studium Logistikmanagement",
+		"Duales Studium Mechatronik",
+		"Duales Studium Wirtschaftsinformatik",
+		"Elektroniker/in - Betriebstechnik",
+		"Industriekaufmann/-frau",
+		"Fachinformatiker/in - Daten- und Prozessanalyse"
     ]
 },
 
