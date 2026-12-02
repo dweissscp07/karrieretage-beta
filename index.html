@@ -49,7 +49,8 @@ header{
     right:20px;
 
     z-index:2000;
-
+background:rgba(0,0,0,.25);
+    backdrop-filter:blur(4px);
     display:flex;
     gap:10px;
 }
@@ -139,19 +140,9 @@ header{
 }
 
 .zoom-controls{
-    position:absolute;
+    position:fixed;
     right:20px;
     bottom:20px;
-    z-index:1000;
-
-    display:flex;
-    align-items:center;
-    gap:12px;
-
-    padding:12px;
-
-    background:rgba(0,0,0,.45);
-    border-radius:14px;
 }
 
 #zoomDisplay{
