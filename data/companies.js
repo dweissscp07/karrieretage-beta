@@ -76,11 +76,12 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     category:"top",
 
     description:
-    "Regional verankerte Genossenschaftsbank mit Ausbildungs- und Studienmöglichkeiten im Finanzbereich.",
+    `Die VerbundVolksbank OWL eG mit ihren sieben regionalen Zweigniederlassungen (s. Standorte) ist die größte genossenschaftliche Regionalbank in Ostwestfalen-Lippe und im Altkreis Brilon. Unsere Kunden – Privatkunden, Selbstständige und Unternehmen – begeistern wir mit einem klaren Bekenntnis zu unserer Heimatregion, mit echter Nähe, schnellen Entscheidungen, Leistungsstärke und Innovation aus eigener Kraft. Nachhaltiges Handeln und eine enge Vernetzung von persönlichen und digitalen Services ist für uns selbstverständlich. Nach dem Motto „Wertschöpfung durch Wertschätzung“ (er)leben die Menschen, die für uns arbeiten, Werte wie Fairness, Anerkennung, Vertrauen, Mut, Empathie und Teamgeist.`,
 
     jobs:[
-        "Bankkaufmann/-frau",
-        "Duales Studium Banking & Finance"
+        "Duales Studium Banking and Finance (B.A.)",
+		"Bankkaufmann/-frau",
+		"Kaufmann/-frau - Dialogmarketing"
     ]
 },
 
