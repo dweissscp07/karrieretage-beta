@@ -7,6 +7,7 @@ const companies = [
     logo:"bremer.jpg",
 
     room:"dreihasen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/bremer-se/447",
 
     x:12,
     y:74,
@@ -14,12 +15,31 @@ const companies = [
     category:"top",
 
     description:
-    "BREMER gehört zu den führenden Unternehmen im schlüsselfertigen Industrie- und Gewerbebau.",
+    `Starte deine Zukunft mit BREMER!
+
+Du suchst einen spannenden Einstieg ins Berufsleben und möchtest Teil eines starken Teams sein? Dann bist du bei BREMER genau richtig! Wir gehören zu den Marktführern im schlüsselfertigen Bauen mit Stahlbetonfertigteilen – das heißt: Wir bauen große Gebäude für bekannte Unternehmen in ganz Deutschland. Und das von Anfang bis Ende – alles aus einer Hand!
+
+Was uns besonders macht?
+Bei BREMER zählen nicht nur Bauprojekte, sondern vor allem die Menschen. Wir sind ein Familienunternehmen mit Herz und halten zusammen. Unser Chef ist persönlich im Unternehmen präsent – hier kennt man sich noch beim Namen. Wertschätzung, Zusammenhalt und ein gutes Miteinander sind für uns genauso wichtig wie top Qualität auf der Baustelle.
+
+Was wir dir bieten:
+
+    - Einen sicheren Ausbildungsplatz in einem erfolgreichen Unternehmen
+    - Ein faires Miteinander und echte Teamarbeit
+    - Persönliche Unterstützung bei deiner Entwicklung
+    - Viele Möglichkeiten zur Weiterbildung – zum Beispiel durch unsere eigene BREMER-Akademie
+    - Und ganz wichtig: Spaß bei der Arbeit!
+
+Werde Teil unseres BREMER-Teams
+Ob auf der Baustelle, im Büro oder in der Produktion – bei uns findest du garantiert den passenden Platz, um deine Stärken zu entdecken und dich weiterzuentwickeln.
+
+Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 
     jobs:[
-        "Bauzeichner/in",
-        "Technische/r Systemplaner/in",
-        "Duales Studium Bauingenieurwesen"
+        "Bautechnische/r Konstrukteur/in",
+        "Hochbaufacharbeiter/in",
+        "Industriekaufmann/-frau",
+		"Beton- und Stahlbetonbauer/in"
     ]
 },
 
