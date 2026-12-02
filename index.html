@@ -43,6 +43,27 @@ header{
     padding:20px;
 }
 
+      .floor-switcher{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.floor-switcher button{
+    background:#005ca9;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 16px;
+    cursor:pointer;
+    font-weight:700;
+}
+
+.floor-switcher button:hover{
+    background:#0070cc;
+}
+      
 .header-brand{
 
     display:flex;
@@ -153,7 +174,7 @@ header{
 .floorplan{
     position:relative;
     width:100%;
-    height:calc(100vh - 140px);
+    height:calc(100vh - 30px);
     background:white;
     border-radius:12px;
     border:1px solid #ccc;
@@ -533,49 +554,7 @@ display:none;
 
 <body>
 
-<header>
 
-    <div class="header-brand">
-
-        <img
-            src="logos/scp07-logo.png"
-            alt="SC Paderborn 07"
-            class="scp-logo">
-
-        <div>
-
-            <h1>
-                NULLSIEBEN KARRIERETAGE
-            </h1>
-
-            <div class="subtitle">
-
-                Karriere entdecken.
-                Zukunft gestalten.
-
-            </div>
-
-        </div>
-
-<div class="header-nav">
-    <button onclick="showRoom('mixed')">EG</button>
-    <button onclick="showRoom('pfauen')">1. OG</button>
-    <button onclick="showRoom('dreihasen')">2. OG</button>
-    <button onclick="showRoom('nullsieben')">3. OG</button>
-</div>
-
-<select id="mobileFloorSelect">
-    <option value="mixed">EG</option>
-    <option value="pfauen">1. OG</option>
-    <option value="dreihasen">2. OG</option>
-    <option value="nullsieben">3. OG</option>
-</select>
-
-
-
-    </div>
-
-</header>
 
 <div class="layout">
 
@@ -584,7 +563,21 @@ display:none;
     <main class="main">
 
         
+<div class="floor-switcher">
 
+    <button onclick="showRoom('mixed')">EG</button>
+    <button onclick="showRoom('pfauen')">1. OG</button>
+    <button onclick="showRoom('dreihasen')">2. OG</button>
+    <button onclick="showRoom('nullsieben')">3. OG</button>
+
+</div>
+
+<select id="mobileFloorSelect">
+    <option value="mixed">EG</option>
+    <option value="pfauen">1. OG</option>
+    <option value="dreihasen">2. OG</option>
+    <option value="nullsieben">3. OG</option>
+</select>
 
       <div id="floorplan" class="floorplan">
 
