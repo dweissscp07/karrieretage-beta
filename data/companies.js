@@ -130,7 +130,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     category:"standard",
 
     description:
-    "Wir, die Kraftverkehrsgesellschaft Paderborn mbH, sind eine 100%ige Tochtergesellschaft der PaderSprinter GmbH und erbringen Dienstleistungen im öffentlichen Personennahverkehr in Paderborn. Über 20 Mio. Menschen fahren Jahr für Jahr pünktlich und sicher mit unserer Busflotte. Service und Qualität stehen bei uns an oberster Stelle. 226 Mitarbeiter sorgen für reibungslose Abläufe vor und hinter den Kulissen bzw. dem Steuer. Als Ausbildungsbetrieb haben wir im Schnitt 7 Auszubildende, die beim PaderSprinter lernen.",
+    `Wir, die Kraftverkehrsgesellschaft Paderborn mbH, sind eine 100%ige Tochtergesellschaft der PaderSprinter GmbH und erbringen Dienstleistungen im öffentlichen Personennahverkehr in Paderborn. Über 20 Mio. Menschen fahren Jahr für Jahr pünktlich und sicher mit unserer Busflotte. Service und Qualität stehen bei uns an oberster Stelle. 226 Mitarbeiter sorgen für reibungslose Abläufe vor und hinter den Kulissen bzw. dem Steuer. Als Ausbildungsbetrieb haben wir im Schnitt 7 Auszubildende, die beim PaderSprinter lernen.`,
 
     jobs:[
         "Berufskraftfahrer/in",
@@ -146,6 +146,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     logo:"bundespolizei.jpg",
 
     room:"dreihasen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/bundespolizei/145",
 
     x:19,
     y:61,
@@ -153,11 +154,11 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     category:"standard",
 
     description:
-    "Karriere im mittleren und gehobenen Polizeivollzugsdienst.",
+    `Wenn du dich für eine Laufbahn bei der Bundespolizei entscheidest, sorgst du für die Sicherheit an Flughäfen, Bahnhöfen, auf See und in der Luft. In anderen Einsatzbereichen ( Bereitschaftspolizei ) ermittelst und fahndest du gegen und nach Kriminellen oder schützt die Goldreserven der Bundesbank. Neben vielfältigen Aufgaben, bieten wir interessante Entwicklungsmöglichkeiten innerhalb der Bundespolizei. Neugierig? Dann sichere dir jetzt einen Gesprächstermin mit unserer Einstellungsberatung. Sichere dir jetzt deine Chance auf einen Ausbildungs- oder Studienplatz und bewerbe dich. Wenn du engagiert bist und die Voraussetzungen stimmen, laden wir dich zum Auswahlverfahren ein. Jetzt bewerben… …und schon am 01.03.2027 oder 01.09.2027 anfangen!`,
 
     jobs:[
-        "Polizeivollzugsdienst",
-        "Duales Studium Bundespolizei"
+        "Polizeivollzugsdienst in der gehobenen Laufbahn der Bundespolizei in Fuldatal",
+		"Polizeivollzugsdienst in der mittleren Laufbahn der Bundespolizei in Fuldatal"
     ]
 },
 
