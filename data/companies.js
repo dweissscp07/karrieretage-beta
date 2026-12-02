@@ -168,6 +168,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     logo:"diebold.png",
 
     room:"nullsieben",
+	website:"https://unternehmen.connect-pb.de/unternehmen/diebold-nixdorf-systems-gmbh/359",
 
     x:50,
     y:69,
