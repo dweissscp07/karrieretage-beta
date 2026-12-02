@@ -166,8 +166,8 @@ const companies = [
 
     room:"dreihasen",
 
-    x:46,
-    y:72,
+    x:34,
+    y:96,
 
     category:"top",
 
