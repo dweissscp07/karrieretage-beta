@@ -69,6 +69,15 @@ background:rgba(0,0,0,.25);
     font-weight:700;
 }
 
+      .floor-switcher button.active{
+    background:white;
+    color:#005ca9;
+
+    box-shadow:
+        0 0 0 2px rgba(255,255,255,.4),
+        0 4px 12px rgba(0,0,0,.25);
+}
+
 .floor-switcher button:hover{
     background:#0070cc;
 }
@@ -557,10 +566,10 @@ display:none;
         
 <div class="floor-switcher">
 
-    <button onclick="showRoom('mixed')">EG</button>
-    <button onclick="showRoom('pfauen')">1. OG</button>
-    <button onclick="showRoom('dreihasen')">2. OG</button>
-    <button onclick="showRoom('nullsieben')">3. OG</button>
+    <button id="btn-mixed" onclick="showRoom('mixed')">EG</button>
+<button id="btn-pfauen" onclick="showRoom('pfauen')">1. OG</button>
+<button id="btn-dreihasen" onclick="showRoom('dreihasen')">2. OG</button>
+<button id="btn-nullsieben" onclick="showRoom('nullsieben')">3. OG</button>
 
 </div>
 
@@ -740,6 +749,13 @@ document
 '.hotspot'
 )
 .forEach(el => el.remove());
+      document
+.querySelectorAll('.floor-switcher button')
+.forEach(btn => btn.classList.remove('active'));
+
+document
+.getElementById('btn-' + room)
+.classList.add('active');
 
 planWrapper.querySelectorAll('.hotspot')
 .forEach(el => el.remove());
