@@ -102,9 +102,7 @@ header{
     background:#0070cc;
 }
 
-#mobileFloorSelect{
-    display:none;
-}
+
 
 .scp-logo{
 
@@ -502,7 +500,7 @@ display:none;
     display:none;
 }
 
-
+ 
 
     .main{
         padding:15px;
@@ -514,17 +512,7 @@ display:none;
     display:none;
 }
 
-#mobileFloorSelect{
-    display:none;
-    width:220px;
-    margin:5px auto;
-    padding:12px;
-    border-radius:10px;
-    border:none;
-    font-weight:700;
-    background:#0057a4;
-    color:white;
-}
+
 
 
 
@@ -584,12 +572,7 @@ display:none;
 
 </div>
 
-<select id="mobileFloorSelect">
-    <option value="mixed">EG</option>
-    <option value="pfauen">1. OG</option>
-    <option value="dreihasen">2. OG</option>
-    <option value="nullsieben">3. OG</option>
-</select>
+
 
       <div id="floorplan" class="floorplan">
 
@@ -861,11 +844,7 @@ window.innerWidth <= 900
 
 showRoom('mixed');
 
-document
-.getElementById('mobileFloorSelect')
-.addEventListener('change', function() {
-    showRoom(this.value);
-});
+
 
 document
 .getElementById('closeInfo')
