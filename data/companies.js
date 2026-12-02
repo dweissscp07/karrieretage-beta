@@ -232,7 +232,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
 {
     name:"St. Vincenz Kliniken",
 
-    logo:"vincenz.jpg",
+    logo:"vincenz.JPG",
 
     room:"pfauen",
 
