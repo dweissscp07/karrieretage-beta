@@ -374,4 +374,27 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	]
 },
 
+	{	
+	name:"Christliches Klinikum Paderborn",
+	logo:"christlichesklinikum.png",
+	x:15,
+	y:66,
+	category:"standard",
+	description:
+`Wir begleiten und unterstützen in der Ausbildung: * Kennenlerntage * Einführungstage, Onboarding in die Praxis * Hauptamtlich freigestellte Praxisanleiter in jedem Einsatzbereich * Schülertreffen, z.B. in der "Ideenwerkstatt" * Enge Zusammenarbeit mit der Pflegeschule * Erreichbarkeit per E-Mail, Telefon und persönlich, für Fragen und Anliegen jeder Art * Unterstützung Lernmethodik * Skills Lab mit praktischen Anleitungsangeboten * Unterstützung Duales Studium durch wissenschaftliche Mitarbeiterin * flache Hierarchien, DU- Angebot`,		
+		jobs:[
+	"Pflegefachassistent/-in",
+	"Pflegefachperson",
+			"FSJ / BFD",
+			"Bachelor Pflege dual",
+			"Beratung Pflegeausbildung",
+			"Anästhesietechnische Assistenz",
+			"Ergotherapeut/in",
+			"Angewandte Therapiewissenschaften - Schwerpunkt Physiotherapie",
+			"Operationstechnische/r Assistent/in",
+			"Logopäde/Logopädin (Staatsexamen)",
+			"Sozialpraktikum"
+	]
+},
+
 ];
