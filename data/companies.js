@@ -317,6 +317,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     logo:"stclara.png",
 
     room:"pfauen",
+	website:"https://unternehmen.connect-pb.de/unternehmen/altenheim-st-clara-ggmbh/788",
 
     x:16,
     y:50,
@@ -345,6 +346,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     y:50,
 
     category:"top",
+	website:"https://unternehmen.connect-pb.de/unternehmen/fachhochschule-der-wirtschaft-fhdw/328",
 
     description:
     `FH­DW - Stu­die­ren wie du willst Die Fachhochschule der Wirtschaft (FHDW) bietet dir duale und berufsbegleitende Bachelor- und Master-Studiengänge in den Bereichen Betriebswirtschaft und Wirtschaftsinformatik an. Du kannst innerhalb der Studiengänge ganz unterschiedliche Schwerpunkte wählen – so dass dein Studium zu deinen Interessen und Stärken passt! Wenn du unsicher bist, hilft dir unser Career Service, den richtigen Studiengang zu finden. Neben der engen Verbindung von Theorie und Praxis bieten dir die überschaubaren Gruppen, die intensive Betreuung durch unsere Dozent*innen, die Studienorganisation und eine Vielzahl internationaler Hochschulkooperationen ein Studium mit attraktiven Karrieremöglichkeiten. Gemeinsam erreichen wir dein Studienziel! Weitere Informationen und Termine für Infoveranstaltungen findest du hier: www.fhdw.de`,
