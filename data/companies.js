@@ -379,7 +379,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	name:"Christliches Klinikum Paderborn",
 	logo:"christlichesklinikum.png",
 		room:"pfauen",
-	x:17,
+	x:16,
 	y:56,
 	category:"standard",
 	description:
