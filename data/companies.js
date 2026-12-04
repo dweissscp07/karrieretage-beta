@@ -358,4 +358,18 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     ]
 },
 
+	{	
+	name:"Caritas Büren",
+	logo:"caritas.png",
+	x:28,
+	y:55,
+	category:"standard",
+	description:
+`Der Caritasverband im Dekanat Büren e.V. und die Caritas Alten- und Krankenhilfe im Dekanat Büren gGmbH erbringt Pflege- und Betreuungsleistungen in unterschiedlichen Versorgungsbereichen und bietet Menschen, die auf Hilfe angewiesen sind, individuelle Unterstützungsangebote. Mit 550 Mitarbeiter*innen in 25 verschiedenen Berufsgruppen ist die Caritas in Büren der größte soziale Arbeitgeber im Südkreis Paderborn. Als wachsendes Unternehmen ist sie immer auf der Suche nach neuen Nachwuchskräften - Auszubildende, wie Dich!`,
+		jobs:[
+	"Pflegefachassistent/-in",
+	"Pflegefachperson"
+	]
+},
+
 ];
