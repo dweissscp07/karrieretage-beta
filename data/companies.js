@@ -380,7 +380,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	logo:"christlichesklinikum.png",
 		room:"pfauen",
 	x:15,
-	y:66,
+	y:56,
 	category:"standard",
 	description:
 `Wir begleiten und unterstützen in der Ausbildung: * Kennenlerntage * Einführungstage, Onboarding in die Praxis * Hauptamtlich freigestellte Praxisanleiter in jedem Einsatzbereich * Schülertreffen, z.B. in der "Ideenwerkstatt" * Enge Zusammenarbeit mit der Pflegeschule * Erreichbarkeit per E-Mail, Telefon und persönlich, für Fragen und Anliegen jeder Art * Unterstützung Lernmethodik * Skills Lab mit praktischen Anleitungsangeboten * Unterstützung Duales Studium durch wissenschaftliche Mitarbeiterin * flache Hierarchien, DU- Angebot`,		
