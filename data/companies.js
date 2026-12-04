@@ -289,11 +289,12 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
 },
 
 {
-    name:"Thormaehlen-Peuckert",
+    name:"Thormählen-Peuckert",
 
     logo:"thormaehlen.gif",
 
     room:"dreihasen",
+	website:"https://www.tp-ing.de/",
 
     x:33,
     y:55,
@@ -301,7 +302,9 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     category:"standard",
 
     description:
-    "n.n.b.",
+    `Thormählen + Peuckert ist ein überregional agierendes Ingenieurbüro, das seine Wurzeln im Bereich des Brücken- und Ingenieurbaus hat.
+
+Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aachen, mit Linus Peuckert, Paderborn, als gemeinsames Unternehmen gegründet. Seit der Gründung arbeiten inzwischen fast 80 Mitarbeiter an vier Standorten in fast allen Bereichen des Bauwesens.`,
 
     jobs:[
         
