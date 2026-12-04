@@ -363,6 +363,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	{	
 	name:"Caritas Büren",
 	logo:"caritas.png",
+		room:"pfauen",
 	x:28,
 	y:50,
 	category:"standard",
@@ -377,6 +378,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	{	
 	name:"Christliches Klinikum Paderborn",
 	logo:"christlichesklinikum.png",
+		room:"pfauen",
 	x:15,
 	y:66,
 	category:"standard",
