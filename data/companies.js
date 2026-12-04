@@ -347,11 +347,14 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     category:"top",
 
     description:
-    "Regional verankerte Genossenschaftsbank mit Ausbildungs- und Studienmöglichkeiten im Finanzbereich.",
+    `FH­DW - Stu­die­ren wie du willst Die Fachhochschule der Wirtschaft (FHDW) bietet dir duale und berufsbegleitende Bachelor- und Master-Studiengänge in den Bereichen Betriebswirtschaft und Wirtschaftsinformatik an. Du kannst innerhalb der Studiengänge ganz unterschiedliche Schwerpunkte wählen – so dass dein Studium zu deinen Interessen und Stärken passt! Wenn du unsicher bist, hilft dir unser Career Service, den richtigen Studiengang zu finden. Neben der engen Verbindung von Theorie und Praxis bieten dir die überschaubaren Gruppen, die intensive Betreuung durch unsere Dozent*innen, die Studienorganisation und eine Vielzahl internationaler Hochschulkooperationen ein Studium mit attraktiven Karrieremöglichkeiten. Gemeinsam erreichen wir dein Studienziel! Weitere Informationen und Termine für Infoveranstaltungen findest du hier: www.fhdw.de`,
 
     jobs:[
-        "Bankkaufmann/-frau",
-        "Duales Studium Banking & Finance"
+        "Einstieg nach Ausbildung/Studium",
+		"Beratung",
+		"Berufsfelderkundungstage",
+		"Studium",
+		"Duales Studium"
     ]
 },
 
