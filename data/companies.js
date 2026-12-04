@@ -324,9 +324,12 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     category:"standard",
 
     description:
-    "n.n.b.",
+    `Das Altenheim St. Clara ist eine Einrichtung der Kongregation der Franziskanerinnen mit 67 Pflegeplätzen inklusive Kurzzeitpflegeplätze. Die Stärke unserer Einrichtung liegt in ihrem hohen baulichen Standard, ihrer Einbindung ins Gemeinwesen mit vielfältigen Kontakten nach außen, einer individuellen fachlich kompetenten Pflege und Betreuung und einer gelebten christlichen Unternehmenskultur. Wir bilden eine Dienstgemeinschaft und tragen an unserem Arbeitsplatz mit der je fachlichen, sozialen Kompetenz und Einsatzbereitschaft zur Weiterentwicklung der Qualität unserer Dienstleistungen bei. Bei uns besteht zudem die Möglichkeit der dreijährigen Ausbildung zur Pflegefachfrau/ zum Pflegefachmann sowie zur Pflegefachassistentin/ zum Pflegefachassistenten. Sie können vor Ihrer Ausbildung auch ein freiwilliges soziales Jahr oder ein Praktikum zum Kennenlernen des Berufsbildes in unserer Einrichtung machen.`,
 
     jobs:[
+		"Pflegefachassistent/-in",
+		"Pflegefachperson",
+		"FSJ/FÖJ/BFD/FHJ+"
         
     ]
 },
