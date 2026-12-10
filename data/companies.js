@@ -162,7 +162,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     ]
 },
 
-<!--{
+/*{
     name:"Diebold Nixdorf Systems GmbH",
 
     logo:"diebold.png",
@@ -188,7 +188,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 		"Industriekaufmann/-frau",
 		"Fachinformatiker/in - Daten- und Prozessanalyse"
     ]
-},-->
+},*/
 
 {
     name:"Kreis Paderborn",
