@@ -49,7 +49,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 	room:"dreihasen",
 	x:19,
 	y:44,
-	category:"top",
+	category:"standard",
 	description:
 	"Die HARTMANN INTERNATIONAL GmbH & Co. KG ist ein mittelständisches, weltweit agierendes Full-Service-Logistikunternehmen mit Sitz in Paderborn und Ibbenbüren. Das Unternehmen befindet sich in sechster Generation in Familienhand und feiert in diesem Jahr sein 170-jähriges Firmenjubiläum. Rund 800 Mitarbeiter sind in den Unternehmensbereichen Spedition und Logistik sowie weltweit der Air, Sea & Rail und der Umzugslogistik beschäftigt. Aktuell bilden wir rund 55 Nachwuchslogistiker in insgesamt acht Bereichen aus.Wer einmal einen Einblick in unsere Logistikwelt erhalten möchte, kann dies gerne in einem Praktikum bei uns tun – egal ob im kaufmännischen oder gewerblichen Bereich.",
 	jobs:[
@@ -127,7 +127,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     x:33,
     y:62,
 
-    category:"standard",
+    category:"top",
 
     description:
     `Wir, die Kraftverkehrsgesellschaft Paderborn mbH, sind eine 100%ige Tochtergesellschaft der PaderSprinter GmbH und erbringen Dienstleistungen im öffentlichen Personennahverkehr in Paderborn. Über 20 Mio. Menschen fahren Jahr für Jahr pünktlich und sicher mit unserer Busflotte. Service und Qualität stehen bei uns an oberster Stelle. 226 Mitarbeiter sorgen für reibungslose Abläufe vor und hinter den Kulissen bzw. dem Steuer. Als Ausbildungsbetrieb haben wir im Schnitt 7 Auszubildende, die beim PaderSprinter lernen.`,
@@ -162,7 +162,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     ]
 },
 
-{
+<!--{
     name:"Diebold Nixdorf Systems GmbH",
 
     logo:"diebold.png",
@@ -188,14 +188,14 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 		"Industriekaufmann/-frau",
 		"Fachinformatiker/in - Daten- und Prozessanalyse"
     ]
-},
+},-->
 
 {
     name:"Kreis Paderborn",
 
     logo:"kreispb.png",
 
-    room:"dreihasen",
+    room:"pfauen",
 
     x:34,
     y:74,
@@ -239,7 +239,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     x:35,
     y:37,
 
-    category:"standard",
+    category:"top",
 
 	bookingUrl:"https://fussballschule.scpaderborn07.de/de/portal/events/369-fast-meeting-st-vincenz-kliniken",
 	website:"https://unternehmen.connect-pb.de/unternehmen/st-vincenz-kliniken/309",
@@ -381,7 +381,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 		room:"pfauen",
 	x:16,
 	y:56,
-	category:"standard",
+	category:"top",
 	description:
 `Wir begleiten und unterstützen in der Ausbildung: * Kennenlerntage * Einführungstage, Onboarding in die Praxis * Hauptamtlich freigestellte Praxisanleiter in jedem Einsatzbereich * Schülertreffen, z.B. in der "Ideenwerkstatt" * Enge Zusammenarbeit mit der Pflegeschule * Erreichbarkeit per E-Mail, Telefon und persönlich, für Fragen und Anliegen jeder Art * Unterstützung Lernmethodik * Skills Lab mit praktischen Anleitungsangeboten * Unterstützung Duales Studium durch wissenschaftliche Mitarbeiterin * flache Hierarchien, DU- Angebot`,		
 		jobs:[
