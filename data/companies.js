@@ -467,5 +467,24 @@ Bei uns erwartet dich ein Umfeld, in dem du täglich wachsen kannst: mit echten 
 		"Fachlagerist/in"
 		]
 },
+
+	{	
+	name:"Medizinisches Zentrum für Gesundheit Bad Lippspringe GmbH (MZG)",
+	logo:"mzb.svg",
+		room:"libori",
+	x:23,
+	y:53,
+	category:"standard",
+website:"https://unternehmen.connect-pb.de/unternehmen/medizinisches-zentrum-fuer-gesundheit-bad-lippspringe-gmbh/389",
+		
+	description:
+`Das Medizinische Zentrum für Gesundheit Bad Lippspringe liegt unmittelbar vor den Toren Paderborns. Wir sind ein Team mit ca. 1200 Mitarbeitern und über 200 Auszubildenden aus den unterschiedlichsten Berufsgruppen und versorgen gemeinsam Patienten in den Bereichen Akutmedizin, Rehabilitation und ambulanter Versorgung. Insgesamt betreiben wir Rund 850 Betten in unterschiedlichen Häusern. Die Karl-Hansen-Klinik ist unser Akutkrankenhaus und kümmert sich um die Bereiche: • Allgemeine Innere Medizin • Palliativstation • Hals-Nasen-Ohren-Heilkunde • Zentrum für Schlafmedizin • Pneumologie und Infektiologie • Pneumologische Frühreha • Intensivstation • Weaningzentrum • Klinik für Seelische Gesundheit • Schmerzzentrum Für die Zukunft sind weitere 40 Betten für die Versorgung der akutpsychiatrischen Patienten geplant. Unsere Rehakliniken: Die Klinik Martinusquelle kümmert sich um Erkrankungen der Atemwege und des Herz- und Kreislaufsystems. Die Teutoburger-Wald-Klinik betreut Patienten mit Erkrankungen der Orthopädie, Traumatologie und Sportmedizin. Die Cecilien-Klinik hat den Schwerpunkt für Anschlussrehabilitation nach einer Krebstherapie. Die Klinik am Park ist unsere Fachklinik für Psychosomatik und Entwöhnungsbehandlung. Seit kurzem haben wir mit der Annenhofklinik in Steinheim einen weiteren Standort und können unser Angebot an Entwöhnungsbehandlungen erweitern. Um die Zukunft unserer MZG Familie zu stärken haben wir ein Team von Ausbilder/-innen und Praxisanleiter/-innen die mit Begeisterung und Motivation Deine Ausbildung vom ersten Tag an begleiten und unterstützen.`,
+	jobs:[
+		"Pflegefachperson",
+		"Pflegefachassistent/in",
+		"Kaufmann/-frau - Büromanagement",
+		"Medizinische/r Fachangestellte/r"
+		]
+},
 	
 ];
