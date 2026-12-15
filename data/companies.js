@@ -432,6 +432,40 @@ Eine Entscheidung über den eigenen Berufsweg zu treffen, kann schwierig erschei
 	jobs:[
 		]
 },
-	
+
+	{	
+	name:"LIDL Vertriebs-GmbH & Co. KG",
+	logo:"lidl.png",
+		room:"dreihasen",
+	x:39,
+	y:56,
+	category:"top",
+website:"https://unternehmen.connect-pb.de/unternehmen/lidl-vertriebs-gmbh-co-kg-paderborn/342",
+		
+	description:
+`Wer wir sind. Was uns antreibt.
+
+Lidl steht für höchste Qualität zum bestmöglichen Preis – vereint mit einem einfachen und zuverlässigen Einkaufserlebnis, das unsere Kunden jeden Tag überzeugt. Mit Qualitätsprodukten, die für jeden Geldbeutel erschwinglich sind. Dieses Versprechen lösen wir jeden Tag ein.
+
+Wir setzen auf gegenseitigen Respekt, Kommunikation auf Augenhöhe und starke Partnerschaften. Gemeinsam mit unseren Partnern arbeiten wir jeden Tag daran, eine lebenswerte Zukunft zu gestalten. 
+
+ 
+Komm ins #teamlidl
+
+Bei Lidl zählt nicht, wie du sein solltest, sondern wer du bist. Wir suchen Menschen, die mit ihrer Persönlichkeit, ihren Ideen und ihrem Drive unser Team bereichern. Menschen, die Chancen erkennen, Verantwortung übernehmen und gemeinsam Großes erreichen wollen.
+
+Bei uns erwartet dich ein Umfeld, in dem du täglich wachsen kannst: mit echten Entwicklungsmöglichkeiten, attraktiver Bezahlung, flexiblen Arbeitszeiten und einem Team, das zusammenhält. Wertschätzung ist bei uns nicht nur ein Wort, sie ist gelebter Alltag.
+
+#teamlidl lohnt sich`,
+	jobs:[
+		"Verkäufer/in",
+		"Duales Studium BWL",
+		"Kaufmann/-frau - Büromanagement",
+		"Kaufmann/-frau - Einzelhandel",
+		"Abiturientenprogramm Führungskraft im Einzelhandel",
+		"Fachkraft für Lagerlogistik",
+		"Fachlagerist/in"
+		]
+},
 	
 ];
