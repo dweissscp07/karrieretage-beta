@@ -473,7 +473,7 @@ Bei uns erwartet dich ein Umfeld, in dem du täglich wachsen kannst: mit echten 
 	logo:"mzb.svg",
 		room:"pfauen",
 	x:23,
-	y:55,
+	y:56,
 	category:"standard",
 website:"https://unternehmen.connect-pb.de/unternehmen/medizinisches-zentrum-fuer-gesundheit-bad-lippspringe-gmbh/389",
 		
