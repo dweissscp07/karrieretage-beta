@@ -125,7 +125,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 	website:"https://unternehmen.connect-pb.de/unternehmen/padersprinter-gmbh-kraftverkehrsgesellschaft-paderborn-mbh/666",
 
     x:14,
-    y:49,
+    y:40,
 
     category:"top",
 
