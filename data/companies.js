@@ -471,7 +471,7 @@ Bei uns erwartet dich ein Umfeld, in dem du täglich wachsen kannst: mit echten 
 	{	
 	name:"Medizinisches Zentrum für Gesundheit Bad Lippspringe GmbH (MZG)",
 	logo:"mzb.svg",
-		room:"libori",
+		room:"dreihasen",
 	x:23,
 	y:53,
 	category:"standard",
