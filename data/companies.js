@@ -364,6 +364,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	name:"Caritas Büren",
 	logo:"caritas.png",
 		room:"pfauen",
+		website:"https://unternehmen.connect-pb.de/unternehmen/caritasverband-im-dekanat-bueren-ev-caritas-alten-und-krankenhilfe-im-dekanat-bueren-ggmbh/659",
 	x:28,
 	y:50,
 	category:"standard",
@@ -399,4 +400,24 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	]
 },
 
+	{	
+	name:"Kolping Bildungswerk Paderborn gGmbH",
+	logo:"kolping.jpg",
+		room:"dreihasen",
+	x:28,
+	y:81,
+	category:"standard",
+	description:
+`Die Kolping-Bildungswerk Paderborn gGmbH gehört mit ihren ca. 2.500 Mitarbeiterinnen und Mitarbeitern, 36 Tochterunternehmen und über 5.000 Teilnehmern täglich zu den großen Aus- und Weiterbildungsanbietern in NRW. Mit unseren Angeboten decken wir die komplette Bildungskette ab. Für jedes Lebensalter bieten wir passgenaue und an den Bedürfnissen unserer Kunden orientierte Bildungsformate an. Dabei stehen wir für „Bildung mit Wert“. Professionalität, Verlässlichkeit und ein festes Wertefundament zeichnen uns aus. Bei uns steht der Mensch im Mittelpunkt.`,		
+		jobs:[
+	"Berufsfachschule B1: Holz- und Bautechnik",
+	"Ausbildungsvorbereitung: Bau- und Holztechnik",
+	"Ausbildungsvorbereitung: Bau- und Holztechnik für junge Frauen",
+	"Ausbildungsvorbereitung: Wirtschaft und Verwaltung",
+	"Ausbildungsvorbereitung: Internationale Klasse"
+	]
+},
+
+
+	
 ];
