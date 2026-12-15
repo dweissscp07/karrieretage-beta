@@ -405,7 +405,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	logo:"kolping.jpg",
 		room:"dreihasen",
 	x:28,
-	y:81,
+	y:71,
 	category:"standard",
 	description:
 `Die Kolping-Bildungswerk Paderborn gGmbH gehört mit ihren ca. 2.500 Mitarbeiterinnen und Mitarbeitern, 36 Tochterunternehmen und über 5.000 Teilnehmern täglich zu den großen Aus- und Weiterbildungsanbietern in NRW. Mit unseren Angeboten decken wir die komplette Bildungskette ab. Für jedes Lebensalter bieten wir passgenaue und an den Bedürfnissen unserer Kunden orientierte Bildungsformate an. Dabei stehen wir für „Bildung mit Wert“. Professionalität, Verlässlichkeit und ein festes Wertefundament zeichnen uns aus. Bei uns steht der Mensch im Mittelpunkt.`,		
