@@ -124,8 +124,8 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/padersprinter-gmbh-kraftverkehrsgesellschaft-paderborn-mbh/666",
 
-    x:33,
-    y:62,
+    x:14,
+    y:49,
 
     category:"top",
 
