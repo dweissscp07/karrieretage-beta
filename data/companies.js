@@ -48,7 +48,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 	logo:"hartmann.png",
 	room:"dreihasen",
 	x:19,
-	y:61,
+	y:50,
 	category:"standard",
 	description:
 	"Die HARTMANN INTERNATIONAL GmbH & Co. KG ist ein mittelständisches, weltweit agierendes Full-Service-Logistikunternehmen mit Sitz in Paderborn und Ibbenbüren. Das Unternehmen befindet sich in sechster Generation in Familienhand und feiert in diesem Jahr sein 170-jähriges Firmenjubiläum. Rund 800 Mitarbeiter sind in den Unternehmensbereichen Spedition und Logistik sowie weltweit der Air, Sea & Rail und der Umzugslogistik beschäftigt. Aktuell bilden wir rund 55 Nachwuchslogistiker in insgesamt acht Bereichen aus.Wer einmal einen Einblick in unsere Logistikwelt erhalten möchte, kann dies gerne in einem Praktikum bei uns tun – egal ob im kaufmännischen oder gewerblichen Bereich.",
