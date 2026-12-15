@@ -418,6 +418,18 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	]
 },
 
+{	
+	name:"Connect",
+	logo:"connect.jpg",
+		room:"mixed",
+	x:62,
+	y:48,
+	category:"top",
+	description:
+`Du hast viele Interessen, aber noch keine Idee, was du beruflich mal werden willst? Du weißt nicht, ob eine Ausbildung oder ein Studium das Richtige für dich ist? Du überlegst, wer dir bei deiner Berufsfindung weiterhelfen kann?
 
+Eine Entscheidung über den eigenen Berufsweg zu treffen, kann schwierig erscheinen – hier findest du alles, was du für deinen Weg brauchst – hilfreiche Infos, wertvolle Tipps, zahlreiche Beratungsangebote und konkrete Unternehmensprofile.`	
+},
+	
 	
 ];
