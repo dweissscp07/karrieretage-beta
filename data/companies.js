@@ -486,5 +486,46 @@ website:"https://unternehmen.connect-pb.de/unternehmen/medizinisches-zentrum-fue
 		"Medizinische/r Fachangestellte/r"
 		]
 },
+
+{	
+	name:"Sparkasse Paderborn-Detmold-Höxter",
+	logo:"sparkasse.png",
+		room:"pfauen",
+	x:28,
+	y:56,
+	category:"standard",
+website:"https://unternehmen.connect-pb.de/unternehmen/sparkasse-paderborndetmoldhoexter/329",
+		
+	description:
+`Du willst einen Job mit Zukunft, Abwechslung und echten Karrierechancen? Dann ist Banking genau dein Ding! 💼💡
+
+Als Banker*in bist du die erste Adresse, wenn es um Geld und Finanzen geht – vom ersten eigenen Girokonto über smarte Geldanlagen bis hin zur Finanzierung von Wohnung, Haus oder Altersvorsorge.
+
+ 
+
+Ob persönlich in der Filiale oder digital per Videoberatung 📱💻: Du bist flexibel unterwegs und immer nah an den Menschen.
+
+Das Beste? Du verbindest Praxis und Theorie – mit einer Ausbildung oder unserem dualem Studium. So legst du den perfekten Grundstein für deine Karriere im Finanzbereich.
+
+ 
+
+Kurz gesagt:
+
+👉 sichere Zukunft
+
+👉 spannende Aufgaben
+
+👉 direkter Kundenkontakt
+
+👉 Ausbildung + Studium = doppelter Vorteil
+
+ 
+
+Klingt gut? Dann starte jetzt durch und gestalte deine Zukunft im Banking! 💥💶`,	
+	jobs:[
+		"Bankkaufmann/-frau",
+		"Bachelor Banking & Sales"
+		]
+},
 	
 ];
