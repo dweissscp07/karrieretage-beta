@@ -47,7 +47,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 	name:"Hartmann International GmbH & Co. KG",
 	logo:"hartmann.png",
 	room:"dreihasen",
-	x:19,
+	x:35,
 	y:56,
 	category:"standard",
 	description:
@@ -148,7 +148,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/bundespolizei/145",
 
-    x:19,
+    x:35,
     y:61,
 
     category:"standard",
@@ -264,7 +264,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/bundeswehr-karriereberatungsbuero-paderborn/316",
 
-    x:40,
+    x:39,
     y:61,
 
     category:"standard",
@@ -296,7 +296,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     room:"dreihasen",
 	website:"https://www.tp-ing.de/",
 
-    x:40,
+    x:39,
     y:55,
 
     category:"standard",
