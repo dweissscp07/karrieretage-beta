@@ -47,7 +47,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 	name:"Hartmann International GmbH & Co. KG",
 	logo:"hartmann.png",
 	room:"dreihasen",
-	x:35,
+	x:33,
 	y:56,
 	category:"standard",
 	description:
@@ -148,7 +148,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/bundespolizei/145",
 
-    x:35,
+    x:33,
     y:61,
 
     category:"standard",
