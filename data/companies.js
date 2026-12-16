@@ -343,7 +343,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     room:"pfauen",
 
     x:14,
-    y:50,
+    y:52,
 
     category:"top",
 	website:"https://unternehmen.connect-pb.de/unternehmen/fachhochschule-der-wirtschaft-fhdw/328",
@@ -380,7 +380,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	name:"Christliches Klinikum Paderborn",
 	logo:"christlichesklinikum.png",
 		room:"pfauen",
-	x:32,
+	x:31,
 	y:56,
 	category:"top",
 	description:
@@ -567,7 +567,7 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 	logo:"westfalentherme.jpg",
 		room:"pfauen",
 	x:38,
-	y:51,
+	y:53,
 	category:"top",
 		website:"https://unternehmen.connect-pb.de/unternehmen/westfalen-therme-gmbh-co-kg/960",
 		
