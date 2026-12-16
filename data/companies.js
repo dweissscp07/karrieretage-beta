@@ -319,7 +319,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     room:"pfauen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/altenheim-st-clara-ggmbh/788",
 
-    x:22,
+    x:20,
     y:50,
 
     category:"standard",
@@ -342,7 +342,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 
     room:"pfauen",
 
-    x:16,
+    x:14,
     y:50,
 
     category:"top",
@@ -472,7 +472,7 @@ Bei uns erwartet dich ein Umfeld, in dem du täglich wachsen kannst: mit echten 
 	name:"Medizinisches Zentrum für Gesundheit Bad Lippspringe GmbH (MZG)",
 	logo:"mzb.svg",
 		room:"pfauen",
-	x:22,
+	x:20,
 	y:56,
 	category:"standard",
 website:"https://unternehmen.connect-pb.de/unternehmen/medizinisches-zentrum-fuer-gesundheit-bad-lippspringe-gmbh/389",
