@@ -264,7 +264,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/bundeswehr-karriereberatungsbuero-paderborn/316",
 
-    x:26,
+    x:40,
     y:61,
 
     category:"standard",
@@ -296,7 +296,7 @@ So möchten wir die Kreisverwaltung Paderborn als bürgernahe, zukunftsorientier
     room:"dreihasen",
 	website:"https://www.tp-ing.de/",
 
-    x:33,
+    x:40,
     y:55,
 
     category:"standard",
