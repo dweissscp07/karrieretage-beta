@@ -543,5 +543,23 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 		
 		]
 },
+
+	{	
+	name:"VKA Verbund katholischer Altenhilfe Paderborn",
+	logo:"vka.png",
+		room:"dreihasen",
+	x:79,
+	y:45,
+	category:"top",
+		website:"https://unternehmen.connect-pb.de/unternehmen/vka-verbund-katholischer-altenhilfe-paderborn-ev/635",
+		
+	description:
+`Suchst Du einen vielseitigen und kompetenten Ausbildungsbegleiter? Dann bist Du bei uns genau richtig! Der VKA bildet in verschiedenen Bereichen des Gesundheitswesens aus. Profitiere von der Vielfalt und dem großen Engagement unserer Einrichtungen. Lerne die Komplexität unterschiedlicher Fachbereiche kennen und werde ein Experte auf Deinem Gebiet. Speziell ausgebildete Mentoren begleiten und unterstützen Dich, sodass Du stets einen Ansprechpartner an Deiner Seite hast. Zudem kooperieren wir mit modernen, innovativen Schulen. Wir freuen uns, Dich in unserer VKA-Familie zu begrüßen.`.
+	jobs:[
+		"Hauswirtschafter/in",
+		"Pflegefachperson",
+		"Pflegefachassistent/-in"
+		]
+},
 	
 ];
