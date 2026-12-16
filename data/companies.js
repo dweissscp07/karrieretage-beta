@@ -319,7 +319,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
     room:"pfauen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/altenheim-st-clara-ggmbh/788",
 
-    x:16,
+    x:22,
     y:50,
 
     category:"standard",
@@ -342,7 +342,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 
     room:"pfauen",
 
-    x:22,
+    x:16,
     y:50,
 
     category:"top",
@@ -566,7 +566,7 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 	name:"Westfalen Therme GmbH & Co KG & Vital Hotel in der Westfalen Therme",
 	logo:"westfalentherme.jpg",
 		room:"pfauen",
-	x:34,
+	x:36,
 	y:51,
 	category:"top",
 		website:"https://unternehmen.connect-pb.de/unternehmen/westfalen-therme-gmbh-co-kg/960",
