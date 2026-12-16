@@ -530,11 +530,11 @@ Klingt gut? Dann starte jetzt durch und gestalte deine Zukunft im Banking! 💥�
 
 {	
 	name:"STRABAG AG",
-	logo:"sparkasse.png",
+	logo:"strabag.png",
 		room:"dreihasen",
 	x:13,
 	y:66,
-	category:"standard",
+	category:"top",
 		
 	description:
 `Bei STRABAG bauen rund 89.000 Menschen an mehr als 2.400 Standorten weltweit am Fortschritt. Einzigartigkeit und individuelle Stärken kennzeichnen dabei nicht nur unsere Projekte, sondern auch jede:n Einzelne:n von uns. Ob im Hoch- und Ingenieurbau, Straßen- und Tiefbau, Brücken- und Tunnelbau, in der Baustoffproduktion, Projektentwicklung oder im Gebäudemanagement – wir denken Bauen weiter: Innovation, Digitalisierung und Nachhaltigkeit sind zentrale Punkte auf unserem Weg zum Bauen von Morgen. STRABAG verfolgt dabei eine klare Nachhaltigkeitsstrategie. Dabei sind Chancengleichheit, Vielfalt und Inklusion genauso integrale Bestandteile dessen, was uns als Unternehmen ausmacht und wie wir arbeiten.
