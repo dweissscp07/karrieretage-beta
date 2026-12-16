@@ -437,7 +437,7 @@ Eine Entscheidung über den eigenen Berufsweg zu treffen, kann schwierig erschei
 	name:"LIDL Vertriebs-GmbH & Co. KG",
 	logo:"lidl.png",
 		room:"dreihasen",
-	x:39,
+	x:46,
 	y:58,
 	category:"top",
 website:"https://unternehmen.connect-pb.de/unternehmen/lidl-vertriebs-gmbh-co-kg-paderborn/342",
