@@ -365,7 +365,7 @@ Das Büro wurde 1991 nach längerer Zusammenarbeit von Dr. Uwe Thormählen, Aach
 	logo:"caritas.png",
 		room:"pfauen",
 		website:"https://unternehmen.connect-pb.de/unternehmen/caritasverband-im-dekanat-bueren-ev-caritas-alten-und-krankenhilfe-im-dekanat-bueren-ggmbh/659",
-	x:26,
+	x:25,
 	y:50,
 	category:"standard",
 	description:
@@ -491,7 +491,7 @@ website:"https://unternehmen.connect-pb.de/unternehmen/medizinisches-zentrum-fue
 	name:"Sparkasse Paderborn-Detmold-Höxter",
 	logo:"sparkasse.png",
 		room:"pfauen",
-	x:26,
+	x:25,
 	y:56,
 	category:"standard",
 website:"https://unternehmen.connect-pb.de/unternehmen/sparkasse-paderborndetmoldhoexter/329",
