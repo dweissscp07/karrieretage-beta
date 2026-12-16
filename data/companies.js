@@ -561,5 +561,30 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 		"Pflegefachassistent/-in"
 		]
 },
+
+{	
+	name:"Westfalen Therme GmbH & Co KG & Vital Hotel in der Westfalen Therme",
+	logo:"westfalentherme.jpg",
+		room:"pfauen",
+	x:34,
+	y:50,
+	category:"top",
+		website:"https://unternehmen.connect-pb.de/unternehmen/westfalen-therme-gmbh-co-kg/960",
+		
+	description:
+`Werde ein Teil der großen Westfalen Therme Familie. Mit über 100 Mitarbeitern und 350.000 Gästen ist die Therme einer der größten Arbeitgeber in der Region.
+
+Egal, ob am Anfang der Karriere oder mit ersten Erfahrungen - wir unterstützen Dich im Job und bei Deiner Entwicklung. Beginne Deinen Berufsweg bei uns! 
+
+    Was brauchst Du? 
+    Schulabschluss der Haupt-, Real-, Gesamtschule oder dem Gymnasium
+    Teamfähigkeit und Organisationsgeschick
+    Einsatzbereitschaft und Engagement`,
+	jobs:[
+		"Fachangestellte/r für Bäderbetriebe",
+		"Koch/Köchin (Vital Hotel)",
+		"Fachmann/-frau für Restaurant und Veranstaltungsgastronomit (Vital Hotel)"
+		]
+},
 	
 ];
