@@ -533,7 +533,7 @@ Klingt gut? Dann starte jetzt durch und gestalte deine Zukunft im Banking! ğŸ’¥ğ
 	logo:"strabag.png",
 		room:"dreihasen",
 	x:13,
-	y:66,
+	y:58,
 	category:"top",
 		
 	description:
