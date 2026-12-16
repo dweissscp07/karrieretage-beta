@@ -548,8 +548,8 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 	name:"VKA Verbund katholischer Altenhilfe Paderborn",
 	logo:"vka.png",
 		room:"dreihasen",
-	x:79,
-	y:45,
+	x:80,
+	y:44,
 	category:"top",
 		website:"https://unternehmen.connect-pb.de/unternehmen/vka-verbund-katholischer-altenhilfe-paderborn-ev/635",
 		
@@ -567,7 +567,7 @@ Gemeinsam setzen wir Vorhaben erfolgreich und partnerschaftlich um und wachsen a
 	logo:"westfalentherme.jpg",
 		room:"pfauen",
 	x:34,
-	y:50,
+	y:51,
 	category:"top",
 		website:"https://unternehmen.connect-pb.de/unternehmen/westfalen-therme-gmbh-co-kg/960",
 		
