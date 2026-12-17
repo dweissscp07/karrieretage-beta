@@ -608,20 +608,17 @@ Egal, ob am Anfang der Karriere oder mit ersten Erfahrungen - wir unterstützen 
 
 {	
 	name:"Zahnmedizinisches Zentrum Paderborn",
-	logo:"knepper.png",
+	logo:"zmz.png",
 		room:"dreihasen",
-	x:27,
-	y:58,
+	x:89,
+	y:75,
 	category:"top",
-	website:"https://www.knepper-gruppe.de/karriere/ausbildung/",
+	website:"https://www.zm-z.de/karriere/",
 		
 	description:
-`Die Knepper Gruppe ist mehr als nur ein Arbeitgeber – wir sind eine Gemeinschaft. Wir arbeiten mit Leidenschaft, Zusammenhalt und Wertschätzung füreinander. Hier erfährst du, warum unsere Mitarbeitenden sich für Knepper entschieden haben und warum auch du ein Teil unseres Teams werden solltest.`,
+`Das Zahnmedizinische Zentrum Paderborn vereint verschiedene Fachbereiche der modernen Zahnmedizin unter einem Dach. Von der allgemeinen Zahnmedizin über die Implantologie und Endodontie bis hin zur Kieferorthopädie und Kinderzahnheilkunde setzen wir auf interdisziplinäre Zusammenarbeit, innovative Behandlungsmethoden und individuelle Entwicklungsmöglichkeiten für unsere Mitarbeiter/innen.`,
 	jobs:[
-		"Baugeräteführer:in",
-		"Bauwerksmechaniker:in",
-		"Berufskraftfahrer:in",
-		"Kauffrau/-mann"
+		
 		]
 },
 	
