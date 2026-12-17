@@ -532,7 +532,7 @@ Klingt gut? Dann starte jetzt durch und gestalte deine Zukunft im Banking! 💥�
 	name:"STRABAG AG",
 	logo:"strabag.png",
 		room:"dreihasen",
-	x:15,
+	x:16,
 	y:58,
 	category:"top",
 		
@@ -589,6 +589,25 @@ Egal, ob am Anfang der Karriere oder mit ersten Erfahrungen - wir unterstützen 
 
 {	
 	name:"Wilhelm Knepper GmbH & Co. KG",
+	logo:"knepper.png",
+		room:"dreihasen",
+	x:27,
+	y:58,
+	category:"top",
+	website:"https://www.knepper-gruppe.de/karriere/ausbildung/",
+		
+	description:
+`Die Knepper Gruppe ist mehr als nur ein Arbeitgeber – wir sind eine Gemeinschaft. Wir arbeiten mit Leidenschaft, Zusammenhalt und Wertschätzung füreinander. Hier erfährst du, warum unsere Mitarbeitenden sich für Knepper entschieden haben und warum auch du ein Teil unseres Teams werden solltest.`,
+	jobs:[
+		"Baugeräteführer:in",
+		"Bauwerksmechaniker:in",
+		"Berufskraftfahrer:in",
+		"Kauffrau/-mann"
+		]
+},
+
+{	
+	name:"Zahnmedizinisches Zentrum Paderborn",
 	logo:"knepper.png",
 		room:"dreihasen",
 	x:27,
