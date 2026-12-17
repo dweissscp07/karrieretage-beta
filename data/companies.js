@@ -611,7 +611,7 @@ Egal, ob am Anfang der Karriere oder mit ersten Erfahrungen - wir unterstützen 
 	logo:"zmz.png",
 		room:"dreihasen",
 	x:89,
-	y:75,
+	y:71,
 	category:"top",
 	website:"https://www.zm-z.de/karriere/",
 		
