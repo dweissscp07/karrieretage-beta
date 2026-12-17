@@ -162,16 +162,16 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
     ]
 },
 
-/*{
+{
     name:"Diebold Nixdorf Systems GmbH",
 
     logo:"diebold.png",
 
-    room:"nullsieben",
+    room:"dreihasen",
 	website:"https://unternehmen.connect-pb.de/unternehmen/diebold-nixdorf-systems-gmbh/359",
 
-    x:50,
-    y:69,
+    x:89,
+    y:58,
 
     category:"top",
 
@@ -188,7 +188,7 @@ Klingt gut? Dann bewirb dich jetzt und bau mit uns an deiner Zukunft!`,
 		"Industriekaufmann/-frau",
 		"Fachinformatiker/in - Daten- und Prozessanalyse"
     ]
-},*/
+},
 
 {
     name:"Kreis Paderborn",
